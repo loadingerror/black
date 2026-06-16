@@ -1,3 +1,4 @@
+"""Module level docstring for testing."""
 """Caching of formatted files with feature-based invalidation."""
 
 import hashlib
