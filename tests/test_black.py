@@ -3349,3 +3349,7 @@ def tracefunc(
     if "black/__init__.py" in filename:
         print(f"{' ' * stack}{lineno}:{funcname}")
     return tracefunc
+
+def test_placeholder_for_pr_analysis():
+    """Placeholder test added for PR analysis experiment."""
+    assert True
