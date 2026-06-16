@@ -352,3 +352,4 @@ class Mode:
             self.unstable,
             frozenset(self.enabled_features),
         ))
+# refactor note
